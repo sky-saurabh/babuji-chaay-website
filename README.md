@@ -131,5 +131,5 @@ Website: https://babujichaay.com
 *Last Updated: February 2026*
 =======
 # babuji-chaay-website
-a fully functional website for babuji chaay cafe 
+A premium dining establishment. This project showcases a clean and professional online presence with product listings, franchise information, and customer contact capabilities.
 >>>>>>> 6fc524473cbdac0b8e925dc51d4a1581c84baa80
